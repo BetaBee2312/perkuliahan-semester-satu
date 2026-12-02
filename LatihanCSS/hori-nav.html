@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Navbar</title>
+    <style>
+        body {
+            background-color: lightblue;
+        }
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #454545;
+        }
+        li {
+            float: left;
+            border-right: 1px solid #bbb;
+        }
+        li:last-child {
+            border-right: none;
+        }
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        a:hover {
+            background-color: #111;
+        }
+        .active {
+            background-color: #04AA6D;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li style="float:right;"><a href="#about">About</a></li>
+    </ul>
+    <h2>Horizontal Navigation Bar</h2>
+    <p>
+        dalam contoh ini, kami membuat kelas "aktif" dengan warna latar belakang hijau dan teks putih. kelas ditambahkan ke tautan "home"
+    </p>
+    <p>
+        dan dalam contoh ini, ketika link navigasi di sorot maka warna background akan berganti karena properti hover
+    </p>
+</body>
+</html>
